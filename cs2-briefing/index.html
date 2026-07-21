@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter-Strike 2 — Briefing</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <div class="nav-brand">CS<span>2</span> // BRIEFING</div>
+        <ul class="nav-links">
+          <li><a href="#what">Overview</a></li>
+          <li><a href="#round">The Round</a></li>
+          <li><a href="#economy">Economy</a></li>
+          <li><a href="#maps">Maps</a></li>
+          <li><a href="#skill">Skill</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="radar-sweep" aria-hidden="true"></div>
+      <div class="radar-blip" aria-hidden="true"></div>
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Live Briefing</div>
+          <h1>Counter-<br />Strike <em>2</em></h1>
+          <p class="lede">
+            A 5-on-5 tactical shooter where money, information, and one bomb
+            decide every 3 minutes. No respawns. No second chances mid-round.
+          </p>
+          <div class="tags">
+            <span class="tag">5v5</span>
+            <span class="tag">Round-based</span>
+            <span class="tag">Bomb Defusal</span>
+            <span class="tag">Source 2 Engine</span>
+          </div>
+        </div>
+
+        <div class="hud">
+          <div class="hud-row"><span>Round 14</span><span>MIRAGE</span></div>
+          <div class="hud-timer mono">0:32</div>
+          <div class="hud-bar"><div class="hud-bar-fill"></div></div>
+          <div class="hud-teams">
+            <span class="ct">CT <span class="score">7</span></span>
+            <span class="t">T <span class="score">6</span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="what">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2>What you're actually doing</h2>
+        </div>
+        <div class="intro-grid">
+          <div>
+            <p>
+              Two teams of five. One side plants a bomb at one of two sites and
+              defends it; the other side stops them, either by killing every
+              attacker or defusing the bomb before it detonates.
+            </p>
+            <p>
+              Every round is a fresh life — die once, and you spectate until the
+              next round starts. That single rule is what makes CS2 tense in a
+              way most shooters aren't: every peek, every trade, every decision
+              carries real weight.
+            </p>
+            <p>
+              Matches are best-of-24 (first to 13), with sides swapping after
+              round 12. Win the gunfights, manage your money, and out-think the
+              other team's plan.
+            </p>
+          </div>
+          <div class="facts-list">
+            <div class="side-fact">
+              <span class="num">1</span>
+              <span class="label">Life per round — no respawns</span>
+            </div>
+            <div class="side-fact">
+              <span class="num">13</span>
+              <span class="label"
+                >Rounds needed to win a half-length match</span
+              >
+            </div>
+            <div class="side-fact">
+              <span class="num">115s</span>
+              <span class="label"
+                >Round timer, from buy phase to detonation window</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="round">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2>The round, start to finish</h2>
+        </div>
+        <div class="round-flow">
+          <div class="flow-step">
+            <span class="flow-time mono">0:00</span>
+            <h3>Buy Phase</h3>
+            <p>
+              Spend the money you earned last round on weapons, armor, and
+              utility. What you can afford shapes the entire round.
+            </p>
+          </div>
+          <div class="flow-step">
+            <span class="flow-time mono">0:20</span>
+            <h3>Info & Execute</h3>
+            <p>
+              Attackers scout with utility and push a bombsite; defenders hold
+              angles and relay what they see to the team.
+            </p>
+          </div>
+          <div class="flow-step">
+            <span class="flow-time mono">1:15</span>
+            <h3>Plant or Retake</h3>
+            <p>
+              Bomb goes down, a 40-second fuse starts. Defenders now have to
+              retake the site and defuse before it blows.
+            </p>
+          </div>
+          <div class="flow-step">
+            <span class="flow-time mono">1:55</span>
+            <h3>Clutch</h3>
+            <p>
+              Last player alive against the odds. Win here and it's the round
+              highlight everyone remembers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="economy">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2>The economy is the real game</h2>
+        </div>
+        <div class="econ-wrap">
+          <p style="color: var(--text-dim); max-width: 42ch">
+            Winning a gunfight is only half the battle — spending correctly is
+            the other half. Lose a round and you get a small consolation payout;
+            win one and you're paid per kill and objective. Good teams read the
+            enemy's likely buy and plan two rounds ahead.
+          </p>
+          <div class="econ-bars">
+            <div class="econ-row">
+              <span>Eco</span>
+              <div class="econ-track"><div class="econ-fill eco"></div></div>
+              <span>$0–2k</span>
+            </div>
+            <div class="econ-row">
+              <span>Force-buy</span>
+              <div class="econ-track"><div class="econ-fill force"></div></div>
+              <span>$3k</span>
+            </div>
+            <div class="econ-row">
+              <span>Full-buy</span>
+              <div class="econ-track"><div class="econ-fill full"></div></div>
+              <span>$5k+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="maps">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2>Where it's played</h2>
+        </div>
+        <div class="maps-grid">
+          <div class="map-card">
+            <h3>Mirage</h3>
+            <span class="map-tag">Balanced — mid control decides</span>
+          </div>
+          <div class="map-card">
+            <h3>Dust II</h3>
+            <span class="map-tag">Long sightlines, classic layout</span>
+          </div>
+          <div class="map-card">
+            <h3>Inferno</h3>
+            <span class="map-tag">Tight corridors, close-quarters</span>
+          </div>
+          <div class="map-card">
+            <h3>Ancient</h3>
+            <span class="map-tag">Utility-heavy, vertical sites</span>
+          </div>
+          <div class="map-card">
+            <h3>Anubis</h3>
+            <span class="map-tag">Open mid, water hazard on B</span>
+          </div>
+          <div class="map-card">
+            <h3>Nuke</h3>
+            <span class="map-tag">Stacked verticality, tough to learn</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" style="border-bottom: none">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2>Why it's still hard after 1,000 hours</h2>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item">
+            <h3>Recoil control</h3>
+            <p>
+              Every gun has a fixed spray pattern. Counteracting it is muscle
+              memory you build over months, not minutes.
+            </p>
+          </div>
+          <div class="skill-item">
+            <h3>Utility lineups</h3>
+            <p>
+              Smokes, flashes, and molotovs land precisely from memorized spots
+              — the difference between a blind execute and a scripted one.
+            </p>
+          </div>
+          <div class="skill-item">
+            <h3>Positioning</h3>
+            <p>
+              Where you stand determines who sees whom first. Great players win
+              the fight before it starts.
+            </p>
+          </div>
+          <div class="skill-item">
+            <h3>Reading the round</h3>
+            <p>
+              Sound, timing, and the enemy's economy tell you their plan before
+              they've committed to it.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p>Counter-Strike 2 — Valve</p>
+        <p>Briefing compiled for new recruits</p>
+      </div>
+    </footer>
+  </body>
+</html>
